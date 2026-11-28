@@ -21,7 +21,7 @@ Plateformes : `linux/amd64`, `linux/arm64`.
 
 ## Vérifier la signature
 
-Chaque image est signée sans clé (Sigstore / cosign) par le workflow de publication :
+Chaque image est signée sans clé (Sigstore / cosign) par le workflow de publication, vérifiable avec cosign 3 :
 
 ```sh
 cosign verify ghcr.io/lerm-devops/vigeum-agent:X.Y.Z \
